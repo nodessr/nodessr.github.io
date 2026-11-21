@@ -346,27 +346,18 @@ A：Clash是策略路由工具，支持多协议与多节点，而Shadowsocks仅
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/clash-v2ray-ss-ssr-2026-11-13.htm">「11月13日」最高速度19.3M/S，2026年V2ray节点/SSR节点/Shadowrocket节点/Singbox节点/Trojan节点/Clash节点每天更新免费机场订阅节点链接</a></p>
+        <p>下一个：<a href="/free-nodes/free-ssr-subscribe-2026-11-15.htm">「11月15日」最高速度22.5M/S，2026年SSR节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点每天更新免费机场订阅节点链接</a></p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 是否还值得使用？</h5></div>
+    <div class="panel-heading"><h5>Matsuri 日志太多如何调整日志级别？</h5></div>
     <div class="panel-body">
-        虽然 SSR 的开发早已停止，但由于它配置简单且部分节点仍然兼容，仍有一定使用场景。不过建议用户逐步迁移到更安全的新协议如 VLESS 或 Trojan，以获得更佳性能与隐蔽性。<hr />    </div>
+        在 Matsuri 或其内核配置中修改日志级别参数（如从 debug 降为 info 或 warning），同时限制日志轮转与最大文件大小。生产环境建议关闭 debug 日志以减少磁盘 I/O 与性能影响。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS + XTLS 的传输效率比 Trojan 高吗？</h5></div>
+    <div class="panel-heading"><h5>SSR 的混淆参数该如何填写？</h5></div>
     <div class="panel-body">
-        在高延迟环境下，VLESS + XTLS 的性能通常比 Trojan 高。XTLS 去掉了冗余加密开销，降低 CPU 占用，提高多连接场景下的吞吐率，尤其在服务器高负载情况下表现更佳。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 是什么？</h5></div>
-    <div class="panel-body">
-        Sing-box 是新一代多协议代理框架，支持 VMess、VLess、Trojan、Hysteria、ShadowTLS 等协议。它比传统 V2Ray 更轻量化、模块化，并针对移动端和 Linux 系统进行了性能优化，受到开发者和高级用户的欢迎。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 如何通过命令行管理配置？</h5></div>
-    <div class="panel-body">
-        Clash 内置命令行接口，可用于启动、停止、切换配置或查看日志。通过命令行运行 `clash -f config.yaml` 可加载指定配置文件，适合服务器或无人值守场景。<hr />    </div>
+        SSR 混淆参数位于节点配置中，通常选择如 tls1.2_ticket_auth 或 http_simple。参数字段可以自定义伪装主机或路径，以模拟正常流量行为，从而提高隐蔽性和抗封锁能力。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Sing-box 的多出口策略有什么作用？</h5></div>
@@ -374,9 +365,9 @@ A：Clash是策略路由工具，支持多协议与多节点，而Shadowsocks仅
         多出口策略允许不同流量通过不同节点访问。例如视频流量通过高速节点，普通网页使用备用节点，实现资源优化与智能分流，提高网络使用体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 支持节点批量更新吗？</h5></div>
+    <div class="panel-heading"><h5>VLESS + XTLS 的传输效率比 Trojan 高吗？</h5></div>
     <div class="panel-body">
-        支持。Nekoray 可通过订阅 URL 批量下载最新节点并替换旧节点。结合定时更新功能，可保持节点列表最新，减少手动维护和配置工作。<hr />    </div>
+        在高延迟环境下，VLESS + XTLS 的性能通常比 Trojan 高。XTLS 去掉了冗余加密开销，降低 CPU 占用，提高多连接场景下的吞吐率，尤其在服务器高负载情况下表现更佳。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow 的 TUN 模式与系统全局代理有何区别？</h5></div>
@@ -384,9 +375,9 @@ A：Clash是策略路由工具，支持多协议与多节点，而Shadowsocks仅
         TUN 模式直接拦截 IP 层流量，不依赖应用代理设置，系统全局代理通常只影响支持 HTTP/HTTPS 的程序。TUN 更适合全局科学上网和游戏环境。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Matsuri 日志太多如何调整日志级别？</h5></div>
+    <div class="panel-heading"><h5>Clash 如何通过命令行管理配置？</h5></div>
     <div class="panel-body">
-        在 Matsuri 或其内核配置中修改日志级别参数（如从 debug 降为 info 或 warning），同时限制日志轮转与最大文件大小。生产环境建议关闭 debug 日志以减少磁盘 I/O 与性能影响。<hr />    </div>
+        Clash 内置命令行接口，可用于启动、停止、切换配置或查看日志。通过命令行运行 `clash -f config.yaml` 可加载指定配置文件，适合服务器或无人值守场景。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Surfboard 是否支持应用分流？</h5></div>
@@ -394,9 +385,19 @@ A：Clash是策略路由工具，支持多协议与多节点，而Shadowsocks仅
         支持。Surfboard 可通过策略组和规则文件将不同应用流量分配到指定节点，保证游戏、视频和浏览器流量走最优节点，提高访问速度和网络稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的混淆参数该如何填写？</h5></div>
+    <div class="panel-heading"><h5>SSR 是否还值得使用？</h5></div>
     <div class="panel-body">
-        SSR 混淆参数位于节点配置中，通常选择如 tls1.2_ticket_auth 或 http_simple。参数字段可以自定义伪装主机或路径，以模拟正常流量行为，从而提高隐蔽性和抗封锁能力。    </div>
+        虽然 SSR 的开发早已停止，但由于它配置简单且部分节点仍然兼容，仍有一定使用场景。不过建议用户逐步迁移到更安全的新协议如 VLESS 或 Trojan，以获得更佳性能与隐蔽性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 是什么？</h5></div>
+    <div class="panel-body">
+        Sing-box 是新一代多协议代理框架，支持 VMess、VLess、Trojan、Hysteria、ShadowTLS 等协议。它比传统 V2Ray 更轻量化、模块化，并针对移动端和 Linux 系统进行了性能优化，受到开发者和高级用户的欢迎。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 支持节点批量更新吗？</h5></div>
+    <div class="panel-body">
+        支持。Nekoray 可通过订阅 URL 批量下载最新节点并替换旧节点。结合定时更新功能，可保持节点列表最新，减少手动维护和配置工作。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -444,16 +445,16 @@ A：Clash是策略路由工具，支持多协议与多节点，而Shadowsocks仅
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-5.htm" title="「11月5日」最高速度20M/S，2025年Trojan节点/Singbox节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点每天更新免费机场订阅节点链接">「11月5日」最高速度20M/S，2025年Trojan节点/Singbox节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-4-free-subscribe-node.htm" title="「11月4日」最高速度19.2M/S，2025年V2ray节点/Trojan节点/Clash节点/Shadowrocket节点/SSR节点/Singbox节点每天更新免费机场订阅节点链接">「11月4日」最高速度19.2M/S，2025年V2ray节点/Trojan节点/Clash节点/Shadowrocket节点/SSR节点/Singbox节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-10-29.htm" title="「10月29日」最高速度18.1M/S，2025年Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点每天更新免费机场订阅节点链接">「10月29日」最高速度18.1M/S，2025年Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-10-19.htm" title="「10月19日」最高速度18.2M/S，2025年V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点每天更新免费机场订阅节点链接">「10月19日」最高速度18.2M/S，2025年V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-3.htm" title="「11月3日」最高速度18.4M/S，2025年Trojan节点/Clash节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点每天更新免费机场订阅节点链接">「11月3日」最高速度18.4M/S，2025年Trojan节点/Clash节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-23.htm" title="「10月23日」最高速度18.3M/S，2025年SSR节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点每天更新免费机场订阅节点链接">「10月23日」最高速度18.3M/S，2025年SSR节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-10-free-high-speed-nodes.htm" title="「10月10日」最高速度19.2M/S，2025年Trojan节点/V2ray节点/Clash节点/Singbox节点/Shadowrocket节点/SSR节点每天更新免费机场订阅节点链接">「10月10日」最高速度19.2M/S，2025年Trojan节点/V2ray节点/Clash节点/Singbox节点/Shadowrocket节点/SSR节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-10-17.htm" title="「10月17日」最高速度21.9M/S，2025年Clash节点/Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点每天更新免费机场订阅节点链接">「10月17日」最高速度21.9M/S，2025年Clash节点/Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-2-free-subscribe-node.htm" title="「11月2日」最高速度22.2M/S，2025年Trojan节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点每天更新免费机场订阅节点链接">「11月2日」最高速度22.2M/S，2025年Trojan节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-21.htm" title="「10月21日」最高速度18.1M/S，2025年Shadowrocket节点/Singbox节点/SSR节点/V2ray节点/Clash节点/Trojan节点每天更新免费机场订阅节点链接">「10月21日」最高速度18.1M/S，2025年Shadowrocket节点/Singbox节点/SSR节点/V2ray节点/Clash节点/Trojan节点每天更新免费机场订阅节点链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-12-free-ssr-node.htm" title="「11月12日」最高速度20.8M/S，2026年SSR节点/V2ray节点/Singbox节点/Clash节点/Trojan节点/Shadowrocket节点每天更新免费机场订阅节点链接">「11月12日」最高速度20.8M/S，2026年SSR节点/V2ray节点/Singbox节点/Clash节点/Trojan节点/Shadowrocket节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-11.htm" title="「10月11日」最高速度18.3M/S，2025年SSR节点/Singbox节点/V2ray节点/Shadowrocket节点/Trojan节点/Clash节点每天更新免费机场订阅节点链接">「10月11日」最高速度18.3M/S，2025年SSR节点/Singbox节点/V2ray节点/Shadowrocket节点/Trojan节点/Clash节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-10-17.htm" title="「10月17日」最高速度21.9M/S，2025年Clash节点/Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点每天更新免费机场订阅节点链接">「10月17日」最高速度21.9M/S，2025年Clash节点/Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-11-17.htm" title="「11月17日」最高速度21.1M/S，2026年Shadowrocket节点/Singbox节点/V2ray节点/SSR节点/Trojan节点/Clash节点每天更新免费机场订阅节点链接">「11月17日」最高速度21.1M/S，2026年Shadowrocket节点/Singbox节点/V2ray节点/SSR节点/Trojan节点/Clash节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-16-node-share.htm" title="「11月16日」最高速度22.1M/S，2026年Singbox节点/Clash节点/Shadowrocket节点/Trojan节点/SSR节点/V2ray节点每天更新免费机场订阅节点链接">「11月16日」最高速度22.1M/S，2026年Singbox节点/Clash节点/Shadowrocket节点/Trojan节点/SSR节点/V2ray节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-free-subscribe-node.htm" title="「11月18日」最高速度18.5M/S，2026年Trojan节点/Clash节点/Shadowrocket节点/SSR节点/Singbox节点/V2ray节点每天更新免费机场订阅节点链接">「11月18日」最高速度18.5M/S，2026年Trojan节点/Clash节点/Shadowrocket节点/SSR节点/Singbox节点/V2ray节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-ssr-subscribe-2026-10-15.htm" title="「10月15日」最高速度19.6M/S，2025年Shadowrocket节点/V2ray节点/Trojan节点/Singbox节点/SSR节点/Clash节点每天更新免费机场订阅节点链接">「10月15日」最高速度19.6M/S，2025年Shadowrocket节点/V2ray节点/Trojan节点/Singbox节点/SSR节点/Clash节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-node-share.htm" title="「11月6日」最高速度18.9M/S，2025年Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Clash节点/Singbox节点每天更新免费机场订阅节点链接">「11月6日」最高速度18.9M/S，2025年Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Clash节点/Singbox节点每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-10-13.htm" title="「10月13日」最高速度21.5M/S，2025年Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点每天更新免费机场订阅节点链接">「10月13日」最高速度21.5M/S，2025年Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点每天更新免费机场订阅节点链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -465,7 +466,7 @@ A：Clash是策略路由工具，支持多协议与多节点，而Shadowsocks仅
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">14</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
